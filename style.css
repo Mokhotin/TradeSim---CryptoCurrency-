@@ -1,0 +1,318 @@
+/* General Styles */
+body {
+    background-color: #000; /* Black background for dark theme */
+    color: #fff; /* White text for contrast */
+    font-family: Arial, sans-serif; /* Modern, clean font */
+    margin: 0; /* Remove default body margin */
+    line-height: 1.6; /* Improve text readability */
+    font-size: 15px; /* Compact font size for better space usage */
+}
+
+a {
+    text-decoration: none; /* Remove underline for links */
+    color: gold; /* Gold color for links */
+    transition: color 0.3s ease; /* Smooth hover effect */
+}
+
+a:hover {
+    color: #ff9900; /* Orange color on hover */
+}
+
+/* Header Styles */
+.topnav {
+    display: flex; /* Flexbox for horizontal layout */
+    justify-content: space-between; /* Space out items in the header */
+    align-items: center; /* Vertically align items */
+    padding: 15px 20px; /* Compact padding */
+    background-color: #111; /* Slightly lighter black */
+    border-bottom: 1px solid #333; /* Subtle bottom border */
+}
+
+.topnav h1 {
+    color: gold; /* Gold color for the title */
+    font-family: fantasy; /* Fancy font for branding */
+    font-size: 24px; /* Adjust title size for better visibility */
+    margin: 0; /* Remove default margin */
+}
+
+.topnav ul {
+    display: flex; /* Arrange menu items horizontally */
+    list-style-type: none; /* Remove bullet points */
+    margin: 0; /* Remove default margin */
+    padding: 0; /* Remove default padding */
+}
+
+.topnav ul li a {
+    color: gold; /* Gold color for menu links */
+    font-family: fantasy; /* Consistent font style */
+    font-size: 14px; /* Compact font size */
+    padding: 5px 10px; /* Add padding for clickable area */
+    border-radius: 3px; /* Subtle rounding for hover effect */
+    transition: background-color 0.3s ease, color 0.3s ease; /* Smooth hover effect */
+}
+
+.topnav ul li a:hover {
+    color: #fff; /* White text on hover */
+    background-color: #ff9900; /* Orange background on hover */
+}
+
+/* Search Bar */
+.search-bar {
+    display: flex; /* Flexbox for horizontal layout */
+    align-items: center; /* Vertically center the input and button */
+    gap: 10px; /* Space between input and button */
+    flex: 1; /* Expand to take available space */
+}
+
+.search-bar input {
+    padding: 6px 10px; /* Compact padding */
+    border: 1px solid #ccc; /* Light border around input */
+    border-radius: 3px; /* Rounded corners */
+    font-size: 14px; /* Font size for input text */
+    outline: none; /* Remove input focus outline */
+    width: 200px; /* Set width for the input field */
+    background-color: #222; /* Dark background for input */
+    color: #fff; /* White text for input */
+    transition: border-color 0.3s ease; /* Smooth focus effect */
+}
+
+.search-bar input:focus {
+    border-color: gold; /* Gold border on focus */
+}
+
+.search-bar button {
+    background-color: #ff9900; /* Orange background */
+    color: #fff; /* White text */
+    border: none; /* Remove default border */
+    padding: 6px 10px; /* Compact padding */
+    border-radius: 3px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    font-size: 14px; /* Font size for button text */
+    transition: background-color 0.3s ease, transform 0.2s ease; /* Smooth hover effect */
+}
+
+.search-bar button:hover {
+    background-color: #e68a00; /* Darker orange on hover */
+    transform: scale(1.05); /* Slight zoom on hover */
+}
+
+/* Balance Section */
+.balance-container {
+    text-align: center; /* Center-align content */
+    margin: 5x ; /* Compact margin */
+    padding: 10px 0; /* Compact padding */
+    font-family: fantasy; /* Fancy font style */
+    font-size: 18px; /* Slightly smaller size */
+    color: gold; /* Gold text */
+    border-bottom: 1px solid #333; /* Subtle separator */
+}
+
+/* Action Section */
+.trading-button {
+    margin: 10px 20px; /* Compact spacing */
+    padding: 10px; /* Compact padding */
+    background-color: #111; /* Dark background */
+    border: 1px solid #333; /* Subtle border */
+    border-radius: 5px; /* Smooth corners */
+}
+
+.trading-button label {
+    color: gold; /* Gold label text */
+    font-size: 14px; /* Compact font */
+    margin-bottom: 5px; /* Reduced spacing */
+    display: block; /* Ensure labels appear above inputs */
+}
+
+.trading-button input,
+.trading-button select {
+    width: 100%; /* Full width for inputs */
+    padding: 6px; /* Compact padding */
+    font-size: 14px; /* Compact font */
+    margin-bottom: 10px; /* Reduced spacing between elements */
+    border: 1px solid #ccc; /* Light border */
+    border-radius: 3px; /* Rounded corners */
+    background-color: #222; /* Dark input background */
+    color: #fff; /* White text */
+}
+
+/* Button Group */
+.button-group {
+    display: flex;
+    gap: 10px; /* Space between buttons */
+}
+
+.button-group button {
+    flex: 1; /* Equal width for buttons */
+    padding: 8px; /* Compact padding */
+    background-color: #ff9900; /* Orange background */
+    border: none;
+    border-radius: 3px; /* Rounded corners */
+    color: #fff; /* White text */
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.button-group button:hover {
+    background-color: #e68a00; /* Darker orange on hover */
+}
+
+/* Buying List */
+.buying-list-container {
+    margin: 10px 20px; /* Compact outer margin */
+    padding: 10px; /* Compact padding */
+    background-color: #111; /* Dark background */
+    border: 1px solid #333; /* Subtle border */
+    border-radius: 5px; /* Smooth corners */
+    color: #fff; /* White text */
+}
+
+.buying-list-container h2 {
+    font-size: 18px; /* Compact heading size */
+    color: gold; /* Gold heading color */
+    margin-bottom: 10px; /* Reduced spacing below heading */
+    text-align: center; /* Center-align heading */
+}
+
+#buying-list-table {
+    width: 100%; /* Full-width table */
+    border-collapse: collapse; /* Remove gaps between cells */
+    font-size: 14px; /* Compact font size */
+}
+
+#buying-list-table thead {
+    background-color: #222; /* Slightly lighter black for header */
+    color: gold; /* Gold for headers */
+}
+
+#buying-list-table th,
+#buying-list-table td {
+    padding: 6px; /* Compact padding */
+    border-bottom: 1px solid #333; /* Subtle row separator */
+    text-align: left; /* Align text to the left */
+}
+
+#buying-list-table tbody tr:hover {
+    background-color: #333; /* Highlight row on hover */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .topnav {
+        flex-direction: column; /* Stack items vertically */
+        align-items: flex-start; /* Align items to the left */
+    }
+
+    .search-bar {
+        width: 100%; /* Full width for search bar */
+    }
+
+    .balance-container,
+    .trading-button,
+    .buying-list-container {
+        margin: 10px; /* Reduce margins for smaller screens */
+    }
+
+    #buying-list-table th,
+    #buying-list-table td {
+        font-size: 12px; /* Compact font for smaller screens */
+    }
+}
+
+/* Crypto List Container */
+.crypto-list-container {
+    margin: 10px auto; /* Center container with compact margins */
+    max-width: 800px; /* Wider width for better visibility */
+    height: 250px; /* Maintain fixed height to save space */
+    overflow-y: auto; /* Enable vertical scrolling */
+    border: 1px solid #333; /* Subtle border for separation */
+    border-radius: 5px; /* Smooth rounded corners */
+    background-color: #111; /* Dark background matching the theme */
+    padding: 8px; /* Compact padding inside */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5); /* Subtle shadow for depth */
+    font-size: 14px; /* Compact font size */
+    color: #e5e5e5; /* Softer white for text */
+}
+
+/* Placeholder Message */
+.crypto-list-container p {
+    text-align: center; /* Center placeholder text */
+    margin: 0; /* Remove default margin */
+    font-size: 14px; /* Compact font */
+    color: #888; /* Subtle gray for placeholder text */
+}
+
+/* Table within Crypto List */
+.crypto-table {
+    width: 100%; /* Full width table */
+    border-collapse: collapse; /* Remove gaps between cells */
+    font-size: 14px; /* Compact font size */
+    color: #e5e5e5; /* Softer white text */
+}
+
+/* Table Header */
+.crypto-table thead {
+    background-color: #222; /* Slightly lighter black for the header */
+    position: sticky; /* Keep the header visible while scrolling */
+    top: 0; /* Stick to the top of the container */
+    z-index: 1; /* Ensure it stays above other content */
+    color: #ffd700; /* Gold for the header text */
+}
+
+/* Table Cells */
+.crypto-table th,
+.crypto-table td {
+    padding: 6px; /* Compact padding inside cells */
+    text-align: left; /* Align text to the left */
+    border-bottom: 1px solid #333; /* Separator between rows */
+}
+
+/* Table Body Rows */
+.crypto-table tbody tr {
+    transition: background-color 0.3s ease; /* Smooth hover effect */
+}
+
+.crypto-table tbody tr:hover {
+    background-color: #333; /* Highlight row on hover */
+}
+
+/* Cryptocurrency Icon */
+.crypto-icon {
+    width: 30px; /* Adjusted smaller size for compact display */
+    height: 30px; /* Consistent height */
+    border-radius: 50%; /* Circle-shaped icons */
+    vertical-align: middle; /* Align icons with text */
+    margin-right: 5px; /* Add spacing between icon and text */
+}
+
+/* Scrollbar Styling */
+.crypto-list-container::-webkit-scrollbar {
+    width: 8px; /* Narrow scrollbar */
+}
+
+.crypto-list-container::-webkit-scrollbar-thumb {
+    background-color: #555; /* Dark scrollbar thumb */
+    border-radius: 5px; /* Rounded scrollbar thumb */
+}
+
+.crypto-list-container::-webkit-scrollbar-thumb:hover {
+    background-color: #777; /* Lighter on hover */
+}
+
+/* Responsive Design for Crypto List */
+@media (max-width: 768px) {
+    .crypto-list-container {
+        max-width: 100%; /* Full width for smaller screens */
+        height: 200px; /* Adjusted height for smaller screens */
+    }
+
+    .crypto-table th,
+    .crypto-table td {
+        font-size: 12px; /* Smaller font for compactness */
+        padding: 4px; /* Reduce padding */
+    }
+
+    .crypto-icon {
+        width: 25px; /* Smaller icon for mobile */
+        height: 25px;
+    }
+}
