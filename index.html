@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TradeSim</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="topnav">
+            <!-- Title -->
+            <h1>TradeSim</h1>
+
+            <!-- Navigation Menu -->
+            <ul>
+                <li><a href="index.html">Crypto</a></li>
+            </ul>
+
+            <!-- Search Bar -->
+            <div class="search-bar">
+                <input type="text" id="search-bar" placeholder="Search cryptocurrency">
+                <button>🔍</button>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <!-- Current Balance -->
+        <div class="balance-container">
+            <p>Balance: $<span id="balance" class="money">0.00</span></p>
+        </div>
+
+        <!-- Crypto List -->
+        <div id="dynamic-crypto-content" class="crypto-list-container">
+            <p>Loading cryptocurrency data...</p>
+        </div>
+
+        <!-- Action Section -->
+        <div class="trading-button">
+            <label for="add-money">Deposit Funds
+                <input type="number" name="add-money" id="add-money">
+            </label>
+            <label for="crypto-select">Select Cryptocurrency
+                <select id="crypto-select" name="type-of-crypto">
+                    <option value="" disabled selected>Select a cryptocurrency</option>
+                </select>
+            </label>
+            <label for="buy-crypto">Purchase Cryptocurrency
+                <input type="number" name="buy-crypto" id="buy-crypto">
+            </label>
+            <label for="sell-crypto">Sell Cryptocurrency
+                <input type="number" name="sell-crypto" id="sell-crypto">
+            </label>
+            <div class="button-group">
+                <button id="update-crypto">Update</button>
+                <button id="reset-assets">Reset</button>
+            </div>
+        </div>
+
+        <!-- Buying List Section -->
+        <div id="buying-list" class="buying-list-container">
+            <h2>Your Purchases</h2>
+            <table id="buying-list-table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Cryptocurrency</th>
+                        <th>Quantity</th>
+                        <th>Total Spent (USD)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Purchased items will be dynamically added here -->
+                </tbody>
+            </table>
+        </div>
+    </main>
+    <footer>
+        <div id="crypto-portfolio"></div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
